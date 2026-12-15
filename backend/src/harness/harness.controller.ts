@@ -6,7 +6,7 @@ export class HarnessController {
   constructor(private readonly harness: HarnessService) {}
 
   @Get('run')
-  run(@Query('mode') mode = 'vulnerable') {
+  async run(@Query('mode') mode = 'vulnerable') {
     return this.harness.run(mode);
   }
 }
